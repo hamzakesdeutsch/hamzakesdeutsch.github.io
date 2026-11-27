@@ -1,1 +1,4 @@
 google.com, pub-3471836620711488, DIRECT, f08c47fec0942fa0
+ironsrc.com, 705261, DIRECT
+vungle.com, 6b0a01f119724f55b8bf0f75, DIRECT, c107d686becd2d77
+ownerdomain=hamzakesdeutsch.github.io
